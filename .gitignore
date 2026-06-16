@@ -1,0 +1,19 @@
+# Dependency directories
+node_modules/
+
+# Local env file containing sensitive API keys and tokens
+.env
+
+# Local storage database (contains group settings and IDs)
+storage.json
+
+# Local debug logs and temporary files
+*debug.txt
+*url.txt
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS metadata
+.DS_Store
+Thumbs.db

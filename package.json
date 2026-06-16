@@ -1,0 +1,21 @@
+{
+  "name": "linebot-army-countdown",
+  "version": "1.0.0",
+  "description": "LINE Bot for military countdown, hourly time report, and Gemini AI chat",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "tunnel:ngrok": "node run_ngrok.js"
+  },
+  "dependencies": {
+    "@google/genai": "^2.8.0",
+    "@line/bot-sdk": "^8.4.1",
+    "@ngrok/ngrok": "^1.7.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "localtunnel": "^2.0.2",
+    "node-cron": "^3.0.3"
+  }
+}
